@@ -1,28 +1,25 @@
 {
 	"schemaVersion": 1,
-	"id": "ziyuntoolbox",
+	"id": "simple-toolbox",
 	"version": "${version}",
-	"name": "ZiYunToolbox（紫芸工具箱）",
-	"description": "一个工具箱模组，拥有18个功能！",
+	"name": "Simple-Toolbox",
+	"description": "集成常用客户端实用功能的工具箱",
 	"authors": [
 		"ZiYun"
 	],
-	"contact": {
-		"homepage": "https://modrinth.com/user/ZiYun"
-	},
 	"license": "CC0-1.0",
-	"icon": "assets/ziyuntoolbox/icon.png",
+	"icon": "assets/simple-toolbox/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"zy.toolbox.ZiYunToolbox"
+			"zy.stb.SimpleToolbox"
 		],
 		"client": [
-			"zy.toolbox.client.ZiYunToolboxClient"
+			"zy.stb.client.SimpleToolboxClient"
 		]
 	},
 	"mixins": [
-		"ziyuntoolbox.mixins.json"
+		"simple-toolbox.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
