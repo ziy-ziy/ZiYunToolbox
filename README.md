@@ -1,7 +1,7 @@
 <details>
 <summary>中文</summary>
 
-# ZiYunToolbox（紫芸工具箱）
+# Simple Toolbox（简单工具箱）
 
 - 一个工具箱模组，拥有18个功能！
 - 大多数功能仅客户端生效，快捷容器功能在服务端安装后可用于多人游戏。
@@ -32,13 +32,11 @@
 ### 设置
 
 - 不透明度：调整工具箱界面的整体不透明度
-- 圆角大小：调整工具箱界面卡片的圆角半径
 - 界面语言：简体中文 / 繁體中文（台灣）/ 繁體中文（香港）/ 日本語 / English，可独立于游戏语言设置
-- 明暗主题：暗黑 / 亮色
 
 </details>
 
-# ZiYunToolbox
+# Simple Toolbox
 
 - A toolbox mod with 18 features!
 - Most features are client-side only; Quick Containers also works in multiplayer once the mod is installed on the server.
@@ -69,6 +67,4 @@
 ### Settings
 
 - Opacity: adjusts the overall opacity of the toolbox interface
-- Corner radius: adjusts the corner radius of the toolbox interface cards
 - Language: 简体中文 / 繁體中文（台灣）/ 繁體中文（香港）/ 日本語 / English, independent of the game language
-- Theme: Dark / Light
